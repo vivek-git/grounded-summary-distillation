@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounded-summary-distillation"
+version = "0.1.0"
+description = "Query-focused grounded summary investigation with cross-tokenizer representation transfer"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+
+[project.optional-dependencies]
+collection = ["pyarrow>=17,<27"]
+training = ["torch>=2.6,<3", "transformers>=5,<6", "accelerate>=1,<2", "peft>=0.15,<1"]
+
+[project.scripts]
+grounded-summary = "grounded_summary.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

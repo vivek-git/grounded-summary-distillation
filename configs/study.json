@@ -1,0 +1,72 @@
+{
+  "project": "grounded-summary-distillation",
+  "teacher": {
+    "model_id": "google/gemma-4-E4B-it",
+    "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+    "frozen": true,
+    "enable_thinking": false,
+    "expected_text_hidden_size": 2560,
+    "expected_text_layers": 42
+  },
+  "student": {
+    "model_id": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "enable_thinking": false,
+    "expected_hidden_size": 1024,
+    "expected_layers": 28
+  },
+  "policy": {
+    "sequence_kd": false,
+    "teacher_generated_targets": false,
+    "teacher_generation_probability": 0.0,
+    "teacher_target_ce_weight": 0.0,
+    "retriever_training": false,
+    "raw_cross_vocab_kl": false,
+    "allowed_target_provenance": ["human"],
+    "held_out_datasets": ["longmemeval"],
+    "generator_imitation_excluded_datasets": ["ragtruth", "locomo", "perltqa", "hotpotqa", "squad_v2"]
+  },
+  "data": {
+    "generator_train": "mixed20k/train",
+    "generator_validation": "mixed20k/validation",
+    "training_corpus_manifest": "data/processed/mixed20k/manifest.json",
+    "human_summary_train_filter": "training_signals contains human_summary_sft",
+    "qa_reward_train_filter": "training_signals contains qa_reward",
+    "grounding_auxiliary_train": "mixed20k/train:grounding_auxiliary",
+    "held_out": ["longmemeval/test", "ragtruth/test", "qmsum/test"],
+    "retrieval_mode": "fixed_evidence",
+    "student_max_input_tokens_pilot": 8192,
+    "student_max_new_tokens": 512,
+    "overflow_policy": "reject_and_report",
+    "citation_supervision": "human_annotation_pending"
+  },
+  "alignment": {
+    "coordinate_system": "utf8_byte_end",
+    "anchor_policy": "common_token_end",
+    "max_retreat_bytes": 64,
+    "fit_split": "train",
+    "selection_split": "validation",
+    "teacher_layer_candidates": [10, 16, 22, 28, 34],
+    "student_layer_candidates": [6, 10, 14, 18, 22],
+    "scale_rule": "frobenius_ratio",
+    "freeze_map_after_fit": true
+  },
+  "experiments": [
+    {"id": "teacher_oracle", "method": "teacher_zero_shot"},
+    {"id": "student_oracle", "method": "student_zero_shot"},
+    {"id": "human_sft", "method": "human_sft", "human_ce_weight": 1.0},
+    {"id": "rep_linear", "method": "representation_kd", "map": "learned_linear", "human_ce_weight": 1.0, "representation_weight": 0.1},
+    {"id": "rep_procrustes", "method": "representation_kd", "map": "frozen_procrustes", "human_ce_weight": 1.0, "representation_weight": 0.1},
+    {"id": "rep_shuffled", "method": "representation_kd", "map": "shuffled_procrustes_control", "human_ce_weight": 1.0, "representation_weight": 0.1},
+    {"id": "rep_random", "method": "representation_kd", "map": "random_semi_orthogonal_control", "human_ce_weight": 1.0, "representation_weight": 0.1},
+    {"id": "gold_uld", "method": "on_policy_uld", "student_rollout_probability": 1.0, "teacher_target_ce_weight": 0.0, "status": "planned_compatibility_check_required"}
+  ],
+  "evaluation": {
+    "seeds": [17, 29, 43],
+    "bootstrap_unit": "source_group",
+    "summary_budgets_words": [64, 128, 256],
+    "primary_metrics": ["claim_support_precision", "query_relevant_fact_recall", "citation_entailment", "temporal_update_accuracy", "abstention_f1"],
+    "utility": "fixed_answer_reader_accuracy_from_summary",
+    "system_metrics": ["student_input_tokens", "output_tokens", "latency", "peak_vram", "overflow_rate"]
+  }
+}

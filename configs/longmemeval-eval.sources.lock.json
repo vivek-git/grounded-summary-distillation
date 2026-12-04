@@ -1,0 +1,26 @@
+{
+  "repository": "xiaowu0162/LongMemEval",
+  "revision": "9e0b455f4ef0e2ab8f2e582289761153549043fc",
+  "files": {
+    "src/evaluation/evaluate_qa.py": {
+      "path": "data/raw/longmemeval_evaluator/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/evaluate_qa.py",
+      "sha256": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251",
+      "url": "https://raw.githubusercontent.com/xiaowu0162/LongMemEval/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/evaluate_qa.py"
+    },
+    "src/evaluation/print_qa_metrics.py": {
+      "path": "data/raw/longmemeval_evaluator/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/print_qa_metrics.py",
+      "sha256": "e9283933a0cefb7a0ded7365e436ae3d1be5aac41853325e6155d83bf07607f0",
+      "url": "https://raw.githubusercontent.com/xiaowu0162/LongMemEval/9e0b455f4ef0e2ab8f2e582289761153549043fc/src/evaluation/print_qa_metrics.py"
+    },
+    "LICENSE": {
+      "path": "data/raw/longmemeval_evaluator/9e0b455f4ef0e2ab8f2e582289761153549043fc/LICENSE",
+      "sha256": "d3c4b9aa54759df6ded337978a6f3b55b75615e5e4525c3b82d7e2627d4b9732",
+      "url": "https://raw.githubusercontent.com/xiaowu0162/LongMemEval/9e0b455f4ef0e2ab8f2e582289761153549043fc/LICENSE"
+    },
+    "README.md": {
+      "path": "data/raw/longmemeval_evaluator/9e0b455f4ef0e2ab8f2e582289761153549043fc/README.md",
+      "sha256": "c4ff45676683d9e2f7cf7d9099d26426f14635ec110dbb1da818d1019a142573",
+      "url": "https://raw.githubusercontent.com/xiaowu0162/LongMemEval/9e0b455f4ef0e2ab8f2e582289761153549043fc/README.md"
+    }
+  }
+}

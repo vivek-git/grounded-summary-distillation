@@ -1,0 +1,15 @@
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+data/raw/
+data/processed/
+artifacts/
+checkpoints/
+.cache-kd/
+runs/
+*.safetensors
+*.pt
+*.npz

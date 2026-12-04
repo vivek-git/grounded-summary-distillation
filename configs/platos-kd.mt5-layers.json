@@ -1,0 +1,18 @@
+{
+  "teacher_layer": 16,
+  "student_encoder_layers": [2, 4, 6],
+  "non_summary_records_per_source": 400,
+  "epochs": 3,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0003,
+  "min_learning_rate": 0.00003,
+  "warmup_fraction": 0.03,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "representation_weight": 0.1,
+  "human_ce_weight": 1.0,
+  "checkpoint_every_steps": 50,
+  "seed": 1729,
+  "sequence_kd": false,
+  "teacher_generated_targets": false
+}

@@ -1,0 +1,15 @@
+# Sources checked on 2026-11-27
+
+Only primary sources are used for the decisions below. Search availability is not a model run or independent reproduction.
+
+| Source | Verified use in this project |
+| --- | --- |
+| [LongMemEval repository](https://github.com/xiaowu0162/LongMemEval), [official dataset](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned), [paper](https://arxiv.org/abs/2410.10813) | Oracle contains evidence sessions; question, answer, timestamps, session IDs, and turn evidence labels exist. This is an evaluation benchmark, not gold-summary training data. |
+| [RAGTruth repository](https://github.com/ParticleMedia/RAGTruth), [paper](https://aclanthology.org/2024.acl-long.585/) | Source/response join on source_id; source task types QA/Summary/Data2txt; response-level splits, quality flags, and hallucination spans. Useful for grounding; not an oracle query-focused summary corpus. |
+| [Gemma 4 E4B IT model card](https://huggingface.co/google/gemma-4-E4B-it), [configuration](https://huggingface.co/google/gemma-4-E4B-it/raw/main/config.json) | Requested model exists. Text config: hidden width 2560, 42 layers, vocabulary 262144, context 131072. Card describes about 8B total including embeddings and 4.5B effective parameters; use the current native processor/model interfaces for text-only integration. |
+| [Qwen3-0.6B model card](https://huggingface.co/Qwen/Qwen3-0.6B), [configuration](https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json) | Requested 0.6B student interpreted as Qwen3-0.6B. Hidden width 1024, 28 layers, vocabulary 151936. Native chat template supports enable_thinking=False. |
+| [Plato’s Key, Hazy Research](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | The accessible canonical page describes frozen-model hidden-state transfer using centered Procrustes rotation and global scale. Geometric alignment alone need not imply functional transfer. It motivates this experimental KD extension; the article does not establish a summary-distillation recipe. The initially indexed November 24 URL returned 404. |
+| [QMSum repository](https://github.com/Yale-LILY/QMSum), [paper](https://arxiv.org/abs/2104.05938) | Human query-summary pairs, specific-query relevant utterance ranges, official meeting splits. Appropriate candidate for content supervision. Citation labels must be added separately. |
+| [ULD paper](https://arxiv.org/abs/2402.12030), [GOLD documentation](https://huggingface.co/docs/trl/main/gold_trainer) | Cross-tokenizer logit distillation exists; GOLD documents textual alignment and probability merging. Current main documentation is mutable. Compatibility and zero sequence-KD behavior require verification against a pinned implementation. |
+
+Dataset revisions and SHA-256 values are pinned in `data/processed/mixed20k/sources.lock.json`; see the [collection data card](dataset-20k.md). Teacher/student revisions are pinned in `configs/kd-models.lock.json` and `configs/study.json`. The KD runtime versions are specified in `requirements-kd.txt`; see the [experiment notes](platos-kd.md).

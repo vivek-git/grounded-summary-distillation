@@ -1,0 +1,202 @@
+{
+  "models": {
+    "teacher": {
+      "model_id": "google/gemma-4-E4B-it",
+      "revision": "4ecc2ba63bcac23ba4a767fc87025b1450f84c9c",
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+          "size": 1570
+        },
+        {
+          "rfilename": "README.md",
+          "blobId": "0a4a3bf163f3a4248d7c46ca32b96dcabd1ab2f4",
+          "size": 27956
+        },
+        {
+          "rfilename": "chat_template.jinja",
+          "blobId": "fbe3b59b625cd1b8850ea592d4203df6ec04684b",
+          "size": 18569
+        },
+        {
+          "rfilename": "config.json",
+          "blobId": "d68960fdcce766f2bfe41436325a8a483a74d125",
+          "size": 5145
+        },
+        {
+          "rfilename": "generation_config.json",
+          "blobId": "e605bb4523b1462ea9d9a3810b9e3ecf7ab7b1f6",
+          "size": 208
+        },
+        {
+          "rfilename": "model.safetensors",
+          "blobId": "80f2abf077d9a1a8ac61833d372ef77085cc9864",
+          "size": 15992595884,
+          "lfs": {
+            "sha256": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503",
+            "size": 15992595884,
+            "pointerSize": 136
+          }
+        },
+        {
+          "rfilename": "processor_config.json",
+          "blobId": "5465974d23e1eca2c46c2809b26c997946ce0d90",
+          "size": 1689
+        },
+        {
+          "rfilename": "tokenizer.json",
+          "blobId": "0e3703ae5fe4459202ad171ccb127b4fcfb7f275",
+          "size": 32156428,
+          "lfs": {
+            "sha256": "91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc",
+            "size": 32156428,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "tokenizer_config.json",
+          "blobId": "6068e357379d36f823c377e30efb101fa2c67fe4",
+          "size": 3082
+        }
+      ],
+      "files": {
+        "chat_template.jinja": {
+          "bytes": 18569,
+          "sha256": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/chat_template.jinja"
+        },
+        "config.json": {
+          "bytes": 5145,
+          "sha256": "33b10c02df3c2e8536cf323d29d53262aaa2f4d11dbe19bc729373fbe90295d4",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json"
+        },
+        "generation_config.json": {
+          "bytes": 208,
+          "sha256": "d4226bbe3117d2d253ba4609720ba82c6c4ce4627a9a6ae05387c78983ac03de",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/generation_config.json"
+        },
+        "processor_config.json": {
+          "bytes": 1689,
+          "sha256": "32bdf45d2ad4cc29a0822ddd157a182de76644f0419a6228d151495256e9813c",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/processor_config.json"
+        },
+        "tokenizer.json": {
+          "bytes": 32156428,
+          "sha256": "91d9cf86906f78e197021fda88214d448e5c120665d0243a8e776e046986c6bc",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/tokenizer.json"
+        },
+        "tokenizer_config.json": {
+          "bytes": 3082,
+          "sha256": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/tokenizer_config.json"
+        },
+        "model.safetensors": {
+          "bytes": 15992595884,
+          "sha256": "cfbd3d2f1cd71bd471c37fe2bf8546d5028d41e5736f64e1ca6c6b8893125503",
+          "url": "https://huggingface.co/google/gemma-4-E4B-it/resolve/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/model.safetensors"
+        }
+      },
+      "snapshot": ".cache-kd\\models\\teacher\\4ecc2ba63bcac23ba4a767fc87025b1450f84c9c"
+    },
+    "student": {
+      "model_id": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+          "size": 1570
+        },
+        {
+          "rfilename": "LICENSE",
+          "blobId": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+          "size": 11343
+        },
+        {
+          "rfilename": "README.md",
+          "blobId": "a50b19e76f5274f9ec99f5a5d99873dca5bff25e",
+          "size": 13965
+        },
+        {
+          "rfilename": "config.json",
+          "blobId": "f5c3703b78ae2a478ae15b247e9f855e0ce2107b",
+          "size": 726
+        },
+        {
+          "rfilename": "generation_config.json",
+          "blobId": "20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+          "size": 239
+        },
+        {
+          "rfilename": "merges.txt",
+          "blobId": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "size": 1671853
+        },
+        {
+          "rfilename": "model.safetensors",
+          "blobId": "a0458bbfda764d86cf930900d5f0f933933da9a3",
+          "size": 1503300328,
+          "lfs": {
+            "sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+            "size": 1503300328,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "tokenizer.json",
+          "blobId": "cd71f61a15a522601badb3dc960d800d9cb3766c",
+          "size": 11422654,
+          "lfs": {
+            "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+            "size": 11422654,
+            "pointerSize": 133
+          }
+        },
+        {
+          "rfilename": "tokenizer_config.json",
+          "blobId": "417d038a63fa3de29cfde265caedae14d1a58d92",
+          "size": 9732
+        },
+        {
+          "rfilename": "vocab.json",
+          "blobId": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "size": 2776833
+        }
+      ],
+      "files": {
+        "config.json": {
+          "bytes": 726,
+          "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+          "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/config.json"
+        },
+        "generation_config.json": {
+          "bytes": 239,
+          "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+          "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/generation_config.json"
+        },
+        "tokenizer.json": {
+          "bytes": 11422654,
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/tokenizer.json"
+        },
+        "tokenizer_config.json": {
+          "bytes": 9732,
+          "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+          "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/tokenizer_config.json"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/vocab.json"
+        },
+        "model.safetensors": {
+          "bytes": 1503300328,
+          "sha256": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+          "url": "https://huggingface.co/Qwen/Qwen3-0.6B/resolve/c1899de289a04d12100db370d81485cdf75e47ca/model.safetensors"
+        }
+      },
+      "snapshot": ".cache-kd\\models\\student\\c1899de289a04d12100db370d81485cdf75e47ca"
+    }
+  }
+}
